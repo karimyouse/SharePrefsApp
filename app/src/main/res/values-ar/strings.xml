@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">SharePrefsApp</string>
+
+    <string name="app_title">محتوى تعليمي</string>
+    <string name="edu_content">مرحباً! هذا الدرس يشرح SharedPreferences:\n\n- تُستخدم لتخزين بيانات بسيطة (مفتاح/قيمة).\n- مناسبة لحفظ إعدادات مثل اللغة وحجم الخط.\n- تبقى البيانات محفوظة بعد إغلاق التطبيق.\n\nجرّب تغيير الإعدادات ثم أعد تشغيل التطبيق لملاحظة بقاء الإعدادات.</string>
+
+    <string name="open_settings">فتح الإعدادات</string>
+
+    <string name="settings">الإعدادات</string>
+    <string name="select_language">اختر اللغة</string>
+    <string name="lang_en">الإنجليزية</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="select_text_size">اختر حجم الخط</string>
+    <string name="size_small">صغير</string>
+    <string name="size_medium">متوسط</string>
+    <string name="size_large">كبير</string>
+
+    <string name="save">حفظ</string>
+</resources>
