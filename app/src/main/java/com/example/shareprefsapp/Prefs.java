@@ -7,8 +7,8 @@ public class Prefs {
 
     private static final String PREF_NAME = "edu_prefs";
 
-    public static final String KEY_LANG = "lang";            // "en" or "ar"
-    public static final String KEY_TEXT_SIZE = "text_size";  // "small" "medium" "large"
+    public static final String KEY_LANG = "lang";
+    public static final String KEY_TEXT_SIZE = "text_size";
 
     private static SharedPreferences sp(Context c) {
         return c.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE);

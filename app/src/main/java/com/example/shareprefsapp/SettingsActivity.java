@@ -47,7 +47,6 @@ public class SettingsActivity extends BaseActivity {
             Prefs.setLang(this, selectedLang);
             Prefs.setTextSize(this, selectedSize);
 
-            // ارجع للرئيسية وطبّق اللغة فوراً
             Intent i = new Intent(SettingsActivity.this, MainActivity.class);
             i.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
             startActivity(i);

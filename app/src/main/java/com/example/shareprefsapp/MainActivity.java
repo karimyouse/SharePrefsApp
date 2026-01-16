@@ -22,7 +22,6 @@ public class MainActivity extends BaseActivity {
         tvReadMore = findViewById(R.id.tvReadMore);
         Button btnSettings = findViewById(R.id.btnSettings);
 
-        // حركة دخول بسيطة (طالبية وسهلة)
         findViewById(R.id.cardLesson).startAnimation(AnimationUtils.loadAnimation(this, R.anim.slide_up));
         findViewById(R.id.cardTip).startAnimation(AnimationUtils.loadAnimation(this, R.anim.slide_up));
         btnSettings.startAnimation(AnimationUtils.loadAnimation(this, R.anim.slide_up));
